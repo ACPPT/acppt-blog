@@ -1,3 +1,4 @@
+window.gtag = window.gtag || function(){}; // no-op tant que GA n'est pas chargé
 (function () {
     var GA_ID = 'G-26N9GETWZ3';
     var CC_DOMAIN = /(^|\.)associationcppt\.fr$/.test(location.hostname) ? '; domain=.associationcppt.fr' : '';
